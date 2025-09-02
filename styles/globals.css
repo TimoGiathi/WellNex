@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: linear-gradient(120deg, #0ea5e9 0%, #9333ea 100%);
+  min-height: 100vh;
+  font-family: "Inter", "Montserrat", "Orbitron", sans-serif;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Glassmorphism card style */
+.glass-card {
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(8px);
+  border-radius: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+/* Futuristic neon button */
+.neon-btn {
+  background: linear-gradient(90deg, #0ea5e9 0%, #9333ea 100%);
+  color: #fff;
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 0 16px #9333ea, 0 0 32px #0ea5e9;
+  font-weight: bold;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.neon-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 32px #9333ea, 0 0 64px #0ea5e9;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  background: #1e293b;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(120deg, #0ea5e9 0%, #9333ea 100%);
+  border-radius: 8px;
+}
+
+/* Animated gradient border for headings */
+.futuristic-heading {
+  font-family: "Orbitron", "Montserrat", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 900;
+  background: linear-gradient(90deg, #0ea5e9, #9333ea);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradient-move 3s infinite linear;
+}
+@keyframes gradient-move {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
